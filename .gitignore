@@ -1,0 +1,21 @@
+# Variables d'environnement — ne jamais committer les clés API
+.env
+
+# Base de données SQLite — générée automatiquement par init_db.py
+database.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
